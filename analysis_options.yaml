@@ -1,0 +1,13 @@
+analyzer:
+  exclude:
+    - build/**
+    - windows/**
+  errors:
+    unused_import: warning
+    unused_local_variable: warning
+
+linter:
+  rules:
+    - avoid_print
+    - prefer_const_constructors
+    - prefer_final_locals

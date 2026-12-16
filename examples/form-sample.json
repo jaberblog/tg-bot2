@@ -1,0 +1,76 @@
+{
+  "id": "form_sample",
+  "name": "فرم نمونه سفارش",
+  "description": "فرم نمونه؛ از پنل «فرم‌ها» ویرایشش کنید.",
+  "adminChatId": "",
+  "steps": [
+    {
+      "id": "step_name",
+      "title": "نام و نام خانوادگی شما چیست؟",
+      "hint": "",
+      "type": "short_text",
+      "required": true,
+      "min": null,
+      "max": null,
+      "regex": "",
+      "options": [],
+      "defaultValue": "",
+      "skipIfStepId": "",
+      "skipIfEquals": "",
+      "allowedExtensions": "",
+      "maxFileMb": 20
+    },
+    {
+      "id": "step_phone",
+      "title": "شماره تماس‌تان را بفرستید.",
+      "hint": "",
+      "type": "phone",
+      "required": true,
+      "min": null,
+      "max": null,
+      "regex": "",
+      "options": [],
+      "defaultValue": "",
+      "skipIfStepId": "",
+      "skipIfEquals": "",
+      "allowedExtensions": "",
+      "maxFileMb": 20
+    },
+    {
+      "id": "step_kind",
+      "title": "نوع درخواست؟",
+      "hint": "",
+      "type": "single_choice",
+      "required": true,
+      "min": null,
+      "max": null,
+      "regex": "",
+      "options": [
+        "خرید",
+        "پشتیبانی",
+        "سایر"
+      ],
+      "defaultValue": "",
+      "skipIfStepId": "",
+      "skipIfEquals": "",
+      "allowedExtensions": "",
+      "maxFileMb": 20
+    },
+    {
+      "id": "step_note",
+      "title": "توضیحات تکمیلی (اختیاری)",
+      "hint": "",
+      "type": "long_text",
+      "required": false,
+      "min": null,
+      "max": null,
+      "regex": "",
+      "options": [],
+      "defaultValue": "",
+      "skipIfStepId": "",
+      "skipIfEquals": "",
+      "allowedExtensions": "",
+      "maxFileMb": 20
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+name: telegram_bot_manager
+description: "مدیریت محلی ربات تلگرام روی ویندوز با Flutter — منوی درختی، فرم، اسکریپت JS و دیتابیس محلی"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  shared_preferences: ^2.5.5
+  flutter_secure_storage: ^11.0.0
+  file_picker: ^13.3.3
+  path_provider: ^2.1.5
+  desktop_drop: 0.8.2
+  sqflite_common_ffi: ^2.4.0
+  quickjs_engine: ^0.1.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
