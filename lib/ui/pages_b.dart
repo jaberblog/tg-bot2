@@ -208,7 +208,8 @@ class _MenusPageState extends State<MenusPage> {
               ),
               onDragStarted: () => _dragStarted(node.id),
               onDragEnd: (_) => _dragEnded(),
-              onDraggableCanceled: (_, _) => _dragEnded(),
+              onDraggableCanceled: (Velocity velocity, Offset offset) =>
+                  _dragEnded(),
               child: const MouseRegion(
                 cursor: SystemMouseCursors.grab,
                 child: Icon(
@@ -303,7 +304,8 @@ class _MenusPageState extends State<MenusPage> {
                   childWhenDragging: Opacity(opacity: 0.35, child: tile),
                   onDragStarted: () => _dragStarted(node.id),
                   onDragEnd: (_) => _dragEnded(),
-                  onDraggableCanceled: (_, _) => _dragEnded(),
+                  onDraggableCanceled: (Velocity velocity, Offset offset) =>
+                      _dragEnded(),
                   child: tile,
                 ),
               ),
